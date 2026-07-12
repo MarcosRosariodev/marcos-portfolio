@@ -1,0 +1,178 @@
+.profile {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.profile__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.profile__intro {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.profile__photo {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: var(--shadow);
+  flex-shrink: 0;
+}
+
+.profile__greeting {
+  font-size: 28px;
+  margin-bottom: 6px;
+}
+
+.profile__role {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 17px;
+}
+
+.profile__info {
+  display: flex;
+  gap: 32px;
+  text-align: left;
+}
+
+.profile__info-block h3 {
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.profile__info-block p {
+  font-size: 15px;
+  margin: 4px 0;
+}
+
+.profile__main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.profile__about {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.profile__about h2 {
+  font-size: 22px;
+}
+
+.profile__about p {
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.profile__socials {
+  display: flex;
+  gap: 12px;
+}
+
+.profile__social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  font-size: 18px;
+  transition: transform 0.15s ease, color 0.15s ease;
+}
+
+.profile__social-link:hover {
+  transform: translateY(-3px);
+  color: #ff5e8a;
+}
+
+.profile__contact-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  align-self: flex-start;
+  padding: 14px 32px;
+  border-radius: 28px;
+  background: var(--gradient-strong);
+  color: #fff;
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: 0.02em;
+  box-shadow: var(--shadow);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.profile__contact-button:hover {
+  transform: translateY(-2px);
+}
+
+.profile__skills {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  text-align: left;
+}
+
+.profile__skills-title {
+  font-size: 18px;
+}
+
+.profile__skills-text {
+  margin: 0 0 6px;
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+@media (max-width: 800px) {
+  .profile__main {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .profile__top {
+    flex-direction: column;
+  }
+
+  .profile__intro {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .profile__about {
+    text-align: center;
+  }
+
+  .profile__socials,
+  .profile__contact-button {
+    align-self: center;
+  }
+
+  .profile__info {
+    text-align: center;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .profile__info-block {
+    text-align: center;
+  }
+}
