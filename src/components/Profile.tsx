@@ -52,7 +52,12 @@ function Profile() {
             ))}
           </div>
 
-          <a className="profile__contact-button" href={`mailto:${contactEmail}`}>
+          <a
+            className="profile__contact-button"
+            href={`https://mail.google.com/mail/?view=cm&fs=1&to=${contactEmail}`}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             {t.contactMe}
             <ContactIcon />
           </a>

@@ -51,6 +51,8 @@ function ProjectModal({ project, onClose }: ProjectModalProps) {
                   allowFullScreen
                 />
               )
+            ) : project.imageUrl ? (
+              <img src={project.imageUrl} alt={project.title} />
             ) : (
               <div className="video__placeholder">{t.videoComingSoon}</div>
             )}
@@ -77,7 +79,7 @@ function ProjectModal({ project, onClose }: ProjectModalProps) {
 
         <div className="links">
           <a href={project.url} target="_blank" rel="noopener noreferrer">
-            {t.accessProject}
+            {project.urlLabel === 'site' ? t.accessSite : t.accessProject}
           </a>
           {project.siteUrl && (
             <a href={project.siteUrl} target="_blank" rel="noopener noreferrer">
@@ -87,6 +89,11 @@ function ProjectModal({ project, onClose }: ProjectModalProps) {
           {project.repoUrl && (
             <a href={project.repoUrl} target="_blank" rel="noopener noreferrer">
               {t.accessRepository}
+            </a>
+          )}
+          {project.appUrl && (
+            <a href={project.appUrl} target="_blank" rel="noopener noreferrer">
+              {t.accessApp}
             </a>
           )}
         </div>

@@ -25,6 +25,7 @@ export interface Translation {
   accessProject: string;
   accessSite: string;
   accessRepository: string;
+  accessApp: string;
   closeModal: string;
   videoComingSoon: string;
 }
@@ -60,6 +61,7 @@ export const translations: Record<Language, Translation> = {
     accessProject: 'Access project',
     accessSite: 'Access site',
     accessRepository: 'Access repository',
+    accessApp: 'View on App Store',
     closeModal: 'Close',
     videoComingSoon: 'Video coming soon',
   },
@@ -93,6 +95,7 @@ export const translations: Record<Language, Translation> = {
     accessProject: 'Acessar projeto',
     accessSite: 'Acesse o Site',
     accessRepository: 'Acessar repositório',
+    accessApp: 'Ver na App Store',
     closeModal: 'Fechar',
     videoComingSoon: 'Vídeo em breve',
   },

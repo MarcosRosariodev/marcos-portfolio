@@ -40,7 +40,8 @@
 }
 
 .project-modal .video iframe,
-.project-modal .video video {
+.project-modal .video video,
+.project-modal .video img {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -48,7 +49,8 @@
   border: 0;
 }
 
-.project-modal .video video {
+.project-modal .video video,
+.project-modal .video img {
   object-fit: contain;
   background: #000;
 }
@@ -116,11 +118,13 @@
   grid-column: 1;
   display: flex;
   flex-wrap: wrap;
+  justify-content: flex-start;
   gap: 12px;
 }
 
 .project-modal .links a {
-  flex: 1 1 160px;
+  flex: 0 1 auto;
+  width: calc(50% - 6px);
   padding: 12px 24px;
   border-radius: 10px;
   background: var(--gradient-strong);

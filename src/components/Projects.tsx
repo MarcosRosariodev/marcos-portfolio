@@ -34,7 +34,12 @@ function Projects() {
         ))}
       </div>
 
-      <a className="projects__view-all" href="#projects">
+      <a
+        className="projects__view-all"
+        href="https://github.com/MarcosRosariodev"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
         {t.viewAllProjects}
       </a>
 
